@@ -1,13 +1,20 @@
 # Granite
 
+> [!CAUTION]
+> **Granite is hard deprecated and no longer accepts changes.**
+>
+> Granite was the ORM for Amber 1.x, which is also hard deprecated. Its final release is [v0.23.4](https://github.com/amberframework/granite/releases/tag/v0.23.4). Thank you to everyone who built it with us.
+>
+> **Amber V2 uses [Grant](https://github.com/crimson-knight/grant)**, an Active Record pattern ORM for Crystal.
+>
+> - **Start with Grant:** [Grant installation guide](https://github.com/crimson-knight/grant/blob/main/docs/getting-started/installation.md)
+> - **Move an Amber 1.x app to V2:** [Amber migration guide](https://github.com/amberframework/amber/blob/v2-dev/docs/migration-guide.md)
+> - **Contribute:** open issues and pull requests on [Grant](https://github.com/crimson-knight/grant) (see its [contributing section](https://github.com/crimson-knight/grant#contributing))
+
 [Amber](https://github.com/amberframework/amber) is a web framework written in
 the [Crystal](https://github.com/crystal-lang/crystal) language.
 
 This project is to provide an ORM in Crystal.
-
-# Looking for maintainers
-
-Granite is looking for volunteers to take over maintainership of the repository, reviewing and merging pull requests, stewarding updates to follow along with Crystal language updates, etc. [More information here](https://github.com/amberframework/granite/issues/462)
 
 ## Documentation
 
@@ -15,11 +22,7 @@ Granite is looking for volunteers to take over maintainership of the repository,
 
 ## Contributing
 
-1. Fork it ( https://github.com/amberframework/granite/fork )
-2. Create your feature branch (git checkout -b my-new-feature)
-3. Commit your changes (git commit -am 'Add some feature')
-4. Push to the branch (git push origin my-new-feature)
-5. Create a new Pull Request
+Granite accepts no new pull requests. Please send your contribution to [Grant](https://github.com/crimson-knight/grant), the ORM for Amber V2.
 
 ## Running tests
 Granite uses Crystal's built in test framework. The tests can be run either within a [dockerized testing environment](#docker-setup) or [locally](#local-setup). 
