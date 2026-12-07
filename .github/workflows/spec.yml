@@ -17,8 +17,8 @@ jobs:
         uses: oprypin/install-crystal@9b5495775080480de42edffd4b49ef733a946ba7 # v1.8.0
         with:
           # ameba ~> 1.5 (the version this frozen repo lints with) does not
-          # compile on current Crystal; 1.8.1 is the newest in the spec matrix.
-          crystal: 1.8.1
+          # compile on Crystal 1.22; master last passed lint on 1.20.
+          crystal: 1.20.3
       - name: Install Ameba
         run: shards install
       - name: Check formatting
